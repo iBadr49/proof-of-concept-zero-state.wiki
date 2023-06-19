@@ -1,7 +1,7 @@
-# Vind je weg 
+# Vind je weg 🗺️
 
 ***
 
-[Opdracht](https://github.com/iBadr49/proof-of-concept-zero-state/wiki/1.-Opdracht)
+📚 [Opdracht](https://github.com/iBadr49/proof-of-concept-zero-state/wiki/1.-Opdracht)
 
-[Ontwerpen](https://github.com/iBadr49/proof-of-concept-zero-state/wiki/2.-Ontwerpen)
+📝 [Ontwerpen](https://github.com/iBadr49/proof-of-concept-zero-state/wiki/2.-Ontwerpen)
